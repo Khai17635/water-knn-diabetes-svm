@@ -21,7 +21,6 @@ End-to-end binary classification workflows covering exploratory data analysis, d
 ## Repository Structure
 
 ```text
-├── 2045230048_TranNguyenKhai_De04.ipynb  # Main analysis and modeling notebook
 ├── water_potability.csv                  # Water quality dataset
 ├── diabetes.csv                          # Diabetes dataset (fetched automatically in notebook)
 ├── svm_diabetes_model.joblib             # Saved balanced RBF-SVM model
